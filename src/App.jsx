@@ -19,7 +19,7 @@ import Blog from "./pages/Blog";
 import ListBlogs from "./pages/ListBlogs";
 
 // Config
-export const backendurl = "https://backend-theta-rust-73.vercel.app";
+export const backendurl = "https://backend-copy-two.vercel.app";
 
 // Page transition variants
 const pageVariants = {
