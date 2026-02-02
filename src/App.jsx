@@ -19,7 +19,7 @@ import Blog from "./pages/Blog";
 import ListBlogs from "./pages/ListBlogs";
 
 // Config
-export const backendurl = "https://backend-copy-two.vercel.app";
+export const backendurl = "https://searchomes-backend.onrender.com";
 
 // Page transition variants
 const pageVariants = {
